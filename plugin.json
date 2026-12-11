@@ -1,0 +1,30 @@
+{
+  "name": "hoshizora-studio",
+  "version": "0.1.0",
+  "description": "Full-stack anime theme pack (4 light/dark themes): 5-area layered wallpapers & transparent character stickers, mobile portrait art, translucent surfaces, tactile styles, custom glows, syntax & ANSI-16 palettes.",
+  "author": {
+    "name": "fulin",
+    "url": "https://github.com/dijkstraplus-ux"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/dijkstraplus-ux/hoshizora-studio",
+  "repository": "https://github.com/dijkstraplus-ux/hoshizora-studio",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Hoshizora Studio",
+      "displayNameZh": "星樱幻境 · 二次元满配主题",
+      "descriptionZh": "拉满全部主题扩展点的二次元满配主题集（浅深 4 套）：5 大区域分层贴图（全窗壁纸、无缝纹理、透明底看板娘大立绘、对话挂角立绘、侧栏 Q 版萌妹）、手机竖屏贴图、半透明透底面板、受控质感组合、Mira 团子换肤与全量色彩/代码/终端系统。",
+      "icon": "pro.mira/icon.png",
+      "cover": "pro.mira/cover.png",
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/sakura-atelier.json",
+          "pro.mira/themes/manga-sketch.json",
+          "pro.mira/themes/cyber-shibuya.json",
+          "pro.mira/themes/starlight-ocean.json"
+        ]
+      }
+    }
+  }
+}
